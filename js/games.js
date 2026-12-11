@@ -263,6 +263,7 @@ export async function loadGamePage() {
             icon.title = positionIcon.title;
             icon.width = 10;
             icon.height = 10;
+            icon.style.marginRight = "5px";
             playerName.appendChild(icon);
           }
 
