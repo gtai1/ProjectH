@@ -63,22 +63,19 @@ function buildRelativePositionStats(player, playerStats) {
 
   const rankings = metrics
     .map(([label, metric]) => {
-      const maxValue = Math.max(
-        ...[...playerStats.values()].map((stats) => stats[metric]),
-      );
-      const value =
-        maxValue > 0 ? (currentStats[metric] / maxValue) * 100 : 0;
       const rank =
         1 +
         [...playerStats.values()].filter(
           (stats) => stats[metric] > currentStats[metric],
         ).length;
+      const maxValue = playerStats.size;
+      const value = rank === 1 ? 100 : rank === 0 ? 0 : 100 - ((rank - 1) * (100 / (maxValue - 1)));
 
       return `
         <div class="scouting-rating">
           <div class="scouting-rating-label">
             <span>${label}</span>
-            <span>#${rank} (${currentStats[metric]})</span>
+            <span>#${rank}/${maxValue} (${currentStats[metric]})</span>
           </div>
           <div class="scouting-rating-bar">
             <div class="scouting-rating-fill" style="width: ${value}%"></div>
