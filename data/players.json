@@ -29,7 +29,7 @@
     "name": "Brandon",
     "number": 10,
     "position": "Right Wing",
-    "image": "",
+    "image": "pepe-placeholder.jpg",
     "scouting": {
       "offensiveProfile": [
         { "label": "Finishing", "value": 99 },
