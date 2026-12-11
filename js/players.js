@@ -400,7 +400,9 @@ export async function loadPlayerPage() {
         statLabel: "assists",
       },
     ].forEach(({ label, getValue, statLabel }) => {
-      const recordCard = document.createElement("article");
+      const recordCard = document.createElement(
+        playerAppearances.length === 0 ? "article" : "a",
+      );
       recordCard.classList.add("player-record-card");
 
       const recordTitle = document.createElement("h5");
@@ -415,6 +417,7 @@ export async function loadPlayerPage() {
         const record = playerAppearances.reduce((best, appearance) =>
           getValue(appearance.stats) > getValue(best.stats) ? appearance : best,
         );
+        recordCard.href = `../games/game.html?game=${record.game.date}`;
         const recordValue = document.createElement("strong");
         recordValue.classList.add("player-record-value");
         recordValue.textContent = `${getValue(record.stats)} ${statLabel}`;
