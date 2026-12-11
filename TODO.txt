@@ -1,4 +1,3 @@
--remove scorer details from games on /games page
--update /games/games page
 -figure out how to avoid game name conflicts (if 2 games on the same day)
--on mobile always show games data in Latest Games section on home page (remove click to expand feature)
+-implement seasons
+-search bar on games page
