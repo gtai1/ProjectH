@@ -139,7 +139,7 @@ export async function loadGoals(id) {
         const row = document.createElement("tr");
 
         row.innerHTML = `
-          <td><strong>${player.name}</strong></td>
+          <td><strong><a href="../players/player.html?name=${encodeURIComponent(player.name)}">${player.name}</a></strong></td>
           <td>${player.gamesPlayed}</td>
           <td>${player.goals}</td>
         `;
