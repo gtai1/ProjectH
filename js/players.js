@@ -216,7 +216,7 @@ export async function loadPlayers() {
 
                     <div class="player-image">
                         <img src="${imagePath}" alt="${player.name} #${player.number}">
-                        <img class="player-card-flip-icon" src="../icons/rotate-left.png" alt="" aria-hidden="true">
+                        <img class="player-card-flip-icon" src="../icons/rotate-left-black.png" alt="" aria-hidden="true">
                     </div>
     
                     <div class="player-info">
@@ -258,7 +258,7 @@ export async function loadPlayers() {
                   <div class="player-card-face player-card-back">
 
                     <div class="player-card-back-header">
-                        <img class="player-card-flip-icon" src="../icons/rotate-left.png" alt="" aria-hidden="true">
+                        <img class="player-card-flip-icon" src="../icons/rotate-left-white.png" alt="" aria-hidden="true">
                         <h4>${player.name} #${player.number}</h4>
                         <div class="player-position">${player.position} | Shoots ${player.handedness} </div>
                     </div>
