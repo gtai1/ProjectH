@@ -249,9 +249,30 @@ export async function loadGamePage() {
           playerStat.classList.add("score-player-stat");
           
           const playerName = document.createElement("div");
+          const positionIcon = player.position === "forward"
+            ? { src: "../icons/letter-f.png", alt: "f", title: "Forward" }
+            : player.position === "defense"
+              ? { src: "../icons/letter-d.png", alt: "d", title: "Defense" }
+              : player.position === "goalie"
+                ? { src: "../icons/letter-g.png", alt: "g", title: "Goalie" }
+                : null;
+          if (positionIcon) {
+            const icon = document.createElement("img");
+            icon.src = positionIcon.src;
+            icon.alt = positionIcon.alt;
+            icon.title = positionIcon.title;
+            icon.width = 10;
+            icon.height = 10;
+            playerName.appendChild(icon);
+          }
+
+          const playerLink = document.createElement("a");
+          playerLink.href = `../players/player.html?name=${encodeURIComponent(player.name)}`;
+
           const strongName = document.createElement("strong");
           strongName.textContent = player.name;
-          playerName.appendChild(strongName);
+          playerLink.appendChild(strongName);
+          playerName.appendChild(playerLink);
 
           const stats = document.createElement("span");
           const goals = player.goals ?? 0;
