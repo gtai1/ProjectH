@@ -78,7 +78,7 @@ export async function loadPlayerStats() {
       const row = document.createElement("tr");
 
       const currentPlayerStreak = playerStreaks.find(playerStreak => playerStreak.name === player.name);
-      const playerNameLink = `<a href="../players/player.html?name=${encodeURIComponent(player.name)}">${player.name}</a>`;
+      const playerNameLink = `<a href="./players/player.html?name=${encodeURIComponent(player.name)}">${player.name}</a>`;
 
       if (currentPlayerStreak.currentGoalStreak >= 3) {
         row.innerHTML = `
@@ -148,7 +148,7 @@ export async function loadGameNews() {
       const formatPlayer = (player) => `
           <span class="news-player-stat">
               <div>
-                ${player.position === 'forward' ? '<img src="./icons/letter-f.png" alt="f" title="Forward" width="10" height="10" />' : player.position === 'defense' ? '<img src="./icons/letter-d.png" alt="d" title="Defense" width="10" height="10" />' : player.position === 'goalie' ? '<img src="./icons/letter-g.png" alt="g" title="Goalie" width="10" height="10" />' : ''} <strong><a href="../players/player.html?name=${encodeURIComponent(player.name)}">${player.name}</a></strong>
+                ${player.position === 'forward' ? '<img src="./icons/letter-f.png" alt="f" title="Forward" width="10" height="10" />' : player.position === 'defense' ? '<img src="./icons/letter-d.png" alt="d" title="Defense" width="10" height="10" />' : player.position === 'goalie' ? '<img src="./icons/letter-g.png" alt="g" title="Goalie" width="10" height="10" />' : ''} <strong><a href="./players/player.html?name=${encodeURIComponent(player.name)}">${player.name}</a></strong>
               </div>
               <span>${player.goals}G · ${player.assists}A · ${player.goals + player.assists}P</span>
           </span>
