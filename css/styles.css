@@ -623,8 +623,20 @@ footer {
 }
 
 .player-card-back-header {
+  position: relative;
   padding-bottom: 8px;
+  padding-right: 30px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.player-card-back-header .player-card-flip-icon {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  cursor: pointer;
 }
 
 .player-card-back h4 {
@@ -768,7 +780,8 @@ footer {
   max-width: none;
   max-height: none;
   object-fit: contain;
-  pointer-events: none;
+  cursor: pointer;
+  pointer-events: auto;
 }
 
 .player-info {

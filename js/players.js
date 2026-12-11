@@ -258,6 +258,7 @@ export async function loadPlayers() {
                   <div class="player-card-face player-card-back">
 
                     <div class="player-card-back-header">
+                        <img class="player-card-flip-icon" src="../icons/rotate-left.png" alt="" aria-hidden="true">
                         <h4>${player.name} #${player.number}</h4>
                         <div class="player-position">${player.position} | Shoots ${player.handedness} </div>
                     </div>
@@ -269,6 +270,14 @@ export async function loadPlayers() {
 
                   </div>
                 `;
+
+      playerCard.querySelectorAll(".player-card-flip-icon").forEach((flipIcon) => {
+        flipIcon.addEventListener("click", (event) => {
+          event.preventDefault();
+          event.stopPropagation();
+          playerCard.classList.toggle("is-flipped");
+        });
+      });
 
       // Add card to the page
       playerLink.appendChild(playerCard);
