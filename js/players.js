@@ -75,7 +75,7 @@ function buildRelativePositionStats(player, playerStats) {
         <div class="scouting-rating">
           <div class="scouting-rating-label">
             <span>${label}</span>
-            <span>#${rank}/${maxValue} (${currentStats[metric]})</span>
+            <span>#${rank} (${currentStats[metric]})</span>
           </div>
           <div class="scouting-rating-bar">
             <div class="scouting-rating-fill" style="width: ${value}%"></div>
@@ -269,7 +269,6 @@ export async function loadPlayers() {
                     </div>
 
                     ${buildRelativePositionStats(player, playerStats)}
-                    ${buildScoutingReport(player.scouting)}
 
                   </div>
 
