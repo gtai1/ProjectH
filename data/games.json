@@ -498,5 +498,49 @@
         "position": "forward"
       }
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "homeScore": 1,
+    "awayScore": 2,
+    "alternateHomeName": "Team Black",
+    "alternateAwayName": "Team White",
+    "players": [
+      {
+        "name": "Angus",
+        "team": "home",
+        "goals": 0,
+        "assists": 0,
+        "position": "defense"
+      },
+      {
+        "name": "Brandon",
+        "team": "home",
+        "goals": 0,
+        "assists": 0,
+        "position": "defense"
+      },
+      {
+        "name": "Dom",
+        "team": "away",
+        "goals": 2,
+        "assists": 0,
+        "position": "forward"
+      },
+      {
+        "name": "Ethan",
+        "team": "home",
+        "goals": 0,
+        "assists": 0,
+        "position": "forward"
+      },
+      {
+        "name": "Gavin",
+        "team": "away",
+        "goals": 0,
+        "assists": 0,
+        "position": "forward"
+      }
+    ]
   }
 ]
